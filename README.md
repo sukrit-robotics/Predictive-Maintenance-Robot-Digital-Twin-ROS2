@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/67a0754d-ca1c-469b-b476-ad7fed38c9dd
+
 # Predictive Maintenance & Digital Twin Anomaly Detection for 6-DOF Industrial Robots (ROS 2 Jazzy)
 
 An Industrial IoT (IIoT) and **Zero-Downtime (ZDT) Predictive Maintenance** digital twin built natively on **ROS 2 Jazzy (Ubuntu 24.04)**.
